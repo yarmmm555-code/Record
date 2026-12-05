@@ -1,0 +1,8 @@
+{
+  "name": "Probe",
+  "description": "List recording and capture tools",
+  "authors": [{ "name": "you", "id": "0" }],
+  "main": "index.js",
+  "hash": "458a0277c0cfca0a7e0e7b8c199b0e814b2039bc274004d3a10b6325c3042542",
+  "vendetta": { "icon": "ic_search" }
+}
